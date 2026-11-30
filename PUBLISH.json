@@ -1,0 +1,13 @@
+﻿{
+  "slug": "pipeline-sample",
+  "name": "管道示例",
+  "summary_zh": "用于验证发布脚本的示例项目",
+  "summary_en": "Sample project for pipeline validation.",
+  "tags": ["sample", "test"],
+  "license": "MIT",
+  "homepage": true,
+  "site_dir": "_site",
+  "entry": "python src/main.py",
+  "screenshots": ["docs\\shot-1.png"],
+  "release": [ { "file": "_release\\sample.zip", "label": "示例包" } ]
+}
